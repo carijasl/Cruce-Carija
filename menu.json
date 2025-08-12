@@ -1,0 +1,38 @@
+{
+    "Entradas": [
+        {
+            "nombre": "Empanadas",
+            "descripcion": "Empanadas de carne o queso",
+            "precio": "$2.50"
+        },
+        {
+            "nombre": "Ceviche",
+            "descripcion": "Ceviche de camarón con maíz tostado",
+            "precio": "$5.00"
+        }
+    ],
+    "Platos principales": [
+        {
+            "nombre": "Lomo Saltado",
+            "descripcion": "Carne salteada con verduras y papas fritas",
+            "precio": "$9.50"
+        },
+        {
+            "nombre": "Pollo a la Brasa",
+            "descripcion": "Acompañado de papas y ensalada",
+            "precio": "$8.00"
+        }
+    ],
+    "Bebidas": [
+        {
+            "nombre": "Chicha Morada",
+            "descripcion": "Bebida tradicional peruana",
+            "precio": "$2.00"
+        },
+        {
+            "nombre": "Agua",
+            "descripcion": "Botella de agua mineral",
+            "precio": "$1.00"
+        }
+    ]
+}
