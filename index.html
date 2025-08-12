@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruce Carija</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cruce Carija</h1>
+        <p>Bienvenidos a nuestro restaurante. Aquí encontrarás lo mejor de la cocina tradicional.</p>
+    </header>
+
+    <main id="menu-container">
+        <h2>Menú</h2>
+        <div id="menu"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Cruce Carija</p>
+    </footer>
+
+    <script>
+        fetch('menu.json')
+            .then(response => response.json())
+            .then(data => {
+                const menuDiv = document.getElementById('menu');
+                for (const categoria in data) {
+                    const section = document.createElement('section');
+                    const title = document.createElement('h3');
+                    title.textContent = categoria;
+                    section.appendChild(title);
+                    const ul = document.createElement('ul');
+                    data[categoria].forEach(item => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `<strong>${item.nombre}</strong>: ${item.descripcion} - <em>${item.precio}</em>`;
+                        ul.appendChild(li);
+                    });
+                    section.appendChild(ul);
+                    menuDiv.appendChild(section);
+                }
+            });
+    </script>
+</body>
+</html>
